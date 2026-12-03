@@ -5,6 +5,7 @@ import unittest
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SKILLS = os.path.join(ROOT, "skills")
+EXPECTED_SKILLS = ["daily-log", "daily-log-setup", "domain-vocabulary", "wiki-synthesis"]
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 
@@ -20,7 +21,7 @@ class SkillSpecTests(unittest.TestCase):
         return sorted(d for d in os.listdir(SKILLS) if os.path.isdir(os.path.join(SKILLS, d)))
 
     def test_expected_skills_exist(self):
-        self.assertEqual(self.skill_dirs(), ["daily-log", "daily-log-setup", "wiki-synthesis"])
+        self.assertEqual(self.skill_dirs(), EXPECTED_SKILLS)
 
     def test_frontmatter_follows_spec(self):
         for d in self.skill_dirs():
@@ -37,13 +38,13 @@ class SkillSpecTests(unittest.TestCase):
                 self.assertLessEqual(len(comp.group(1)), 500)
             self.assertLess(len(body.splitlines()), 500)
 
-    def test_only_three_skill_md_files_in_repo(self):
+    def test_only_expected_skill_md_files_in_repo(self):
         found = []
         for dirpath, dirs, files in os.walk(ROOT):
             dirs[:] = [x for x in dirs if x != ".git"]
             if "SKILL.md" in files:
                 found.append(os.path.relpath(dirpath, ROOT))
-        self.assertEqual(sorted(found), ["skills/daily-log", "skills/daily-log-setup", "skills/wiki-synthesis"])
+        self.assertEqual(sorted(found), [os.path.join("skills", s) for s in EXPECTED_SKILLS])
 
     def test_redact_copies_are_identical(self):
         a = open(os.path.join(SKILLS, "daily-log/scripts/redact.py"), "rb").read()
