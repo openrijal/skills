@@ -21,7 +21,7 @@ Ask **one question per message**, in order, and wait for each answer. Use the pl
 
 ## Before you start
 
-1. Confirm the `daily-log` skill is installed next to this one (the same skills folder). Its `references/` folder holds the templates and scheduler examples you will use. If it is missing, tell the user to run `npx skills add openrijal/skills --skill '*'` or copy the `daily-log` folder from the repo, then continue.
+1. Confirm the `daily-log` skill is installed next to this one (the same skills folder). Its `references/` folder holds the templates and scheduler examples you will use. If it is missing, tell the user to run `npx skills add openrijal/skills --skill daily-log --skill daily-log-setup --skill wiki-synthesis` or copy the `daily-log` folder from the repo, then continue.
 2. Check Python: `python3 --version`. The runner uses it for redaction. If it is missing, tell the user and continue. The runner then redacts by eye, which is weaker.
 3. **Never** create, move, rename, or delete anything in the user's notes before a clear yes for that specific change.
 
