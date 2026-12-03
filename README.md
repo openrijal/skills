@@ -7,17 +7,17 @@ Agent skills for keeping a daily log, turning it into a wiki, and sharing a conc
 - **wiki-synthesis**: a weekly step. It reads the new daily logs and updates a wiki (entities, projects, decisions, an index) in the style you picked.
 - **domain-vocabulary**: a short shared glossary and checklist of high-leverage terms across game feel, UX, and formal verification (TLA+), with triggers, checks, and a non-vacuity rule for TLA+ invariants. Load it in any project or reference it from `AGENTS.md`.
 
-The skills follow the open [Agent Skills](https://agentskills.io/specification) format. They run in any agent that supports it. They schedule wherever your runtime or your OS can.
+The skills follow the open [Agent Skills](https://agentskills.io/specification) format. They run in any agent that supports it. The daily-log skills schedule wherever your runtime or your OS can.
 
 ## Install
 
 With the [`skills`](https://github.com/vercel-labs/skills) CLI (needs Node.js 22.20 or later):
 
 ```bash
-npx skills add openrijal/skills --list                              # see what is in the repo
-npx skills add openrijal/skills --skill '*'                         # install all skills
-npx skills add openrijal/skills --skill domain-vocabulary           # install just domain-vocabulary
-npx skills add openrijal/skills --skill daily-log -g -a claude-code # one skill, global, one agent
+npx skills add openrijal/skills --list                                      # see what is in the repo
+npx skills add openrijal/skills --skill '*'                                 # install all skills
+npx skills add openrijal/skills --skill domain-vocabulary                   # install just domain-vocabulary
+npx skills add openrijal/skills --skill domain-vocabulary -g -a claude-code # one skill, global, one agent
 ```
 
 Or copy by hand. Each folder in `skills/` is a complete skill. Put the folders in your agent's skills folder:
@@ -32,7 +32,15 @@ Or copy by hand. Each folder in `skills/` is a complete skill. Put the folders i
 
 Folders come from the `skills` CLI's agent table. For daily logging, install all three daily-log skills (`daily-log-setup`, `daily-log`, and `wiki-synthesis`), because they share templates and scripts. `domain-vocabulary` is standalone.
 
-## Quick start
+## Using domain-vocabulary
+
+Install `domain-vocabulary` globally or per project, or point to it from a project's `AGENTS.md`:
+
+```markdown
+When planning or reviewing game-feel, UX, or TLA+ work, read the `domain-vocabulary` skill.
+```
+
+## Quick start (daily log)
 
 1. Tell your agent: "Run the daily-log-setup skill."
 2. Answer the questions, one at a time. It never changes your notes without a yes.
