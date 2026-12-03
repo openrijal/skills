@@ -68,7 +68,7 @@ Scan the relevant section during planning, design review, or PR review.
 
 ### Formal verification
 
-> **Hard rule (TLA+):** Every TLA+ invariant needs a reachability or non-vacuity check under the same `.cfg` (same constants, `CONSTRAINT`, and symmetry) as the real check. Define a witness for the states the invariant constrains (for `P => Q`, `Witness == P`), add `NotWitness == ~Witness` to `INVARIANTS`, and require TLC to report `NotWitness` violated with a trace; or inject a deliberately violated canary property that TLC must catch. A passing TLC run without a non-vacuity check does not prove the invariant was exercised.
+> **Hard rule (TLA+):** Every TLA+ invariant needs a reachability or non-vacuity check using the same model settings (constants, `CONSTRAINT`, and symmetry) as the real check. In the `.tla` module, define a witness for the constrained states (for `P => Q`, `Witness == P` and `NotWitness == ~Witness`), run a separate witness check with `INVARIANT NotWitness` in `.cfg` and require TLC to report `NotWitness` violated with a trace, then run the real invariants to completion with the witness disabled (TLC halts on the first violation, so a combined run can miss a real failure). Alternatively, inject a deliberately violated canary property in a separate run that TLC must catch. A passing TLC run without a non-vacuity check does not prove the invariant was exercised.
 
 - **Liveness**
   - **Definition:** A temporal property stating that something good eventually happens (such as a request eventually completing or a queue eventually draining).
@@ -85,4 +85,4 @@ Scan the relevant section during planning, design review, or PR review.
 - **Vacuously true**
   - **Definition:** An implication, quantifier, or invariant that passes only because its precondition never holds or its target states are never reached.
   - **Applies when:** Writing TLA+ invariants (`P => Q`, `\A x \in S : ...`), temporal properties, property-based tests, or guarded assertions.
-  - **What to check:** Apply the TLA+ hard rule above (witness state via `NotWitness == ~Witness` or a violated canary property that TLC must find), and verify that guarded branches and quantified domains are non-empty in reachable states.
+  - **What to check:** Apply the TLA+ hard rule above (a separate witness run with `INVARIANT NotWitness` or a violated canary run that TLC must catch), and verify that guarded branches and quantified domains are non-empty in reachable states.
