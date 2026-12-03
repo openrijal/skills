@@ -1,10 +1,11 @@
 # skills
 
-Three agent skills for keeping a daily log and turning it into a wiki. This is a reference repo: it shows how the author does it, and it works if you want to copy it.
+Agent skills for keeping a daily log, turning it into a wiki, and sharing a concise domain vocabulary across projects. This is a reference repo: it shows how the author does it, and it works if you want to copy it.
 
 - **daily-log-setup**: a one-time interview. It asks about your notes tool, vault layout, agent sessions, connectors, and rules, writes your config, installs the skills, and sets a schedule.
 - **daily-log**: the runner. Each night it reads your agent sessions and other sources, redacts secrets, and writes one note for the day.
 - **wiki-synthesis**: a weekly step. It reads the new daily logs and updates a wiki (entities, projects, decisions, an index) in the style you picked.
+- **domain-vocabulary**: a short shared glossary and checklist of high-leverage terms across game feel, UX, and formal verification (TLA+), with triggers, checks, and a non-vacuity rule for TLA+ invariants. Load it in any project or reference it from `AGENTS.md`.
 
 The skills follow the open [Agent Skills](https://agentskills.io/specification) format. They run in any agent that supports it. They schedule wherever your runtime or your OS can.
 
@@ -13,9 +14,10 @@ The skills follow the open [Agent Skills](https://agentskills.io/specification) 
 With the [`skills`](https://github.com/vercel-labs/skills) CLI (needs Node.js 22.20 or later):
 
 ```bash
-npx skills add openrijal/skills --list                 # see what is in the repo
-npx skills add openrijal/skills --skill '*'            # install all three
-npx skills add openrijal/skills --skill daily-log -g -a claude-code   # one skill, global, one agent
+npx skills add openrijal/skills --list                              # see what is in the repo
+npx skills add openrijal/skills --skill '*'                         # install all skills
+npx skills add openrijal/skills --skill domain-vocabulary           # install just domain-vocabulary
+npx skills add openrijal/skills --skill daily-log -g -a claude-code # one skill, global, one agent
 ```
 
 Or copy by hand. Each folder in `skills/` is a complete skill. Put the folders in your agent's skills folder:
@@ -28,7 +30,7 @@ Or copy by hand. Each folder in `skills/` is a complete skill. Put the folders i
 | Hermes Agent | `.hermes/skills/` | `~/.hermes/skills/` |
 | OpenClaw | `skills/` | `~/.openclaw/skills/` |
 
-Folders come from the `skills` CLI's agent table. Install all three skills, because they share templates and scripts.
+Folders come from the `skills` CLI's agent table. For daily logging, install all three daily-log skills (`daily-log-setup`, `daily-log`, and `wiki-synthesis`), because they share templates and scripts. `domain-vocabulary` is standalone.
 
 ## Quick start
 
@@ -138,6 +140,8 @@ skills/
     SKILL.md
     scripts/        redact.py, extract_sessions.py
     references/     session-sources.md, schedulers.md, templates/
+  domain-vocabulary/
+    SKILL.md
   wiki-synthesis/
     SKILL.md
     scripts/        redact.py (a copy, checked by a test)
