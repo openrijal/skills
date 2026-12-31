@@ -1,11 +1,12 @@
 # skills
 
-Agent skills for keeping a daily log, turning it into a wiki, and sharing a concise domain vocabulary across projects. This is a reference repo: it shows how the author does it, and it works if you want to copy it.
+Agent skills for keeping a daily log, turning it into a wiki, and sharing concise domain and visual-motion vocabularies across projects. This is a reference repo: it shows how the author does it, and it works if you want to copy it.
 
 - **daily-log-setup**: a one-time interview. It asks about your notes tool, vault layout, agent sessions, connectors, and rules, writes your config, installs the skills, and sets a schedule.
 - **daily-log**: the runner. Each night it reads your agent sessions and other sources, redacts secrets, and writes one note for the day.
 - **wiki-synthesis**: a weekly step. It reads the new daily logs and updates a wiki (entities, projects, decisions, an index) in the style you picked.
 - **domain-vocabulary**: a short shared glossary and checklist of high-leverage terms across game feel, UX, and formal verification (TLA+), with triggers, checks, and a non-vacuity rule for TLA+ invariants. Load it in any project or reference it from `AGENTS.md`.
+- **visual-motion-vocabulary**: a shared glossary of 12 visual, lighting, and motion techniques (color script, parallax layers, atmospheric perspective, squash and stretch, rim lighting, bloom, and more) for making UIs, games, animations, and AI video prompts look or move better without vague style words. Cross-links `domain-vocabulary`.
 
 The skills follow the open [Agent Skills](https://agentskills.io/specification) format. They run in any agent that supports it. The daily-log skills schedule wherever your runtime or your OS can.
 
@@ -17,6 +18,7 @@ With the [`skills`](https://github.com/vercel-labs/skills) CLI (needs Node.js 22
 npx skills add openrijal/skills --list                                      # see what is in the repo
 npx skills add openrijal/skills --skill '*'                                 # install all skills
 npx skills add openrijal/skills --skill domain-vocabulary                   # install just domain-vocabulary
+npx skills add openrijal/skills --skill visual-motion-vocabulary            # install just visual-motion-vocabulary
 npx skills add openrijal/skills --skill domain-vocabulary -g -a claude-code # one skill, global, one agent
 ```
 
@@ -30,14 +32,15 @@ Or copy by hand. Each folder in `skills/` is a complete skill. Put the folders i
 | Hermes Agent | `.hermes/skills/` | `~/.hermes/skills/` |
 | OpenClaw | `skills/` | `~/.openclaw/skills/` |
 
-Folders come from the `skills` CLI's agent table. For daily logging, install all three daily-log skills (`daily-log-setup`, `daily-log`, and `wiki-synthesis`), because they share templates and scripts. `domain-vocabulary` is standalone.
+Folders come from the `skills` CLI's agent table. For daily logging, install all three daily-log skills (`daily-log-setup`, `daily-log`, and `wiki-synthesis`), because they share templates and scripts. `domain-vocabulary` and `visual-motion-vocabulary` can be installed individually (install both if you want the local cross-link from `visual-motion-vocabulary` to `domain-vocabulary`'s Hitstop entry).
 
-## Using domain-vocabulary
+## Using the vocabulary skills
 
-Install `domain-vocabulary` globally or per project, or point to it from a project's `AGENTS.md`:
+Install `domain-vocabulary` or `visual-motion-vocabulary` globally or per project, or point to them from a project's `AGENTS.md`:
 
 ```markdown
 When planning or reviewing game-feel, UX, or TLA+ work, read the `domain-vocabulary` skill.
+When improving UI, game, animation, or AI video visual craft and motion, read the `visual-motion-vocabulary` skill.
 ```
 
 ## Quick start (daily log)
@@ -149,6 +152,8 @@ skills/
     scripts/        redact.py, extract_sessions.py
     references/     session-sources.md, schedulers.md, templates/
   domain-vocabulary/
+    SKILL.md
+  visual-motion-vocabulary/
     SKILL.md
   wiki-synthesis/
     SKILL.md
