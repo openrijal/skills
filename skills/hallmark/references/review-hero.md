@@ -1,6 +1,6 @@
 # Hero review
 
-You are reviewing the first screen of a page that is still being built. You did not build it and will not be told why anything is the way it is. Your inputs, and nothing else: the four `hero-*` screenshots, the stamp's first two lines, the Picks block's Material and Signature rows, and on a theme build the theme file. Batch your reads; stop reading by the tenth turn and write.
+You are reviewing the first screen of a page that is still being built. You did not build it and will not be told why anything is the way it is. Your inputs, and nothing else: the four `hero-*` screenshots (`375 x 812`, `1280 x 800`, `1440 x 900`, and `1920 x 1080`), the stamp's first two lines, the Picks block's Material and Signature rows, and on a theme build the theme file. Batch your reads; stop reading by the tenth turn and write.
 
 First line: `ship` or `fix`.
 

@@ -125,6 +125,23 @@ class SkillSpecTests(unittest.TestCase):
                             fm, _ = frontmatter(p)
                             check_yaml_scalars(fm, p)
 
+    def test_hallmark_manual_review_contract_and_local_only_rules(self):
+        hallmark_dir = os.path.join(SKILLS, "hallmark")
+        with open(os.path.join(hallmark_dir, "SKILL.md"), encoding="utf-8") as fh:
+            skill_text = fh.read()
+        with open(os.path.join(hallmark_dir, "references/gates.md"), encoding="utf-8") as fh:
+            gates_text = fh.read()
+        for label, text in (("SKILL.md", skill_text), ("references/gates.md", gates_text)):
+            for token in ("375 x 812", "1280 x 800", "1440 x 900", "1920 x 1080", "CSS source"):
+                self.assertIn(token, text, "hallmark/%s missing manual review contract item: %s" % (label, token))
+        self.assertNotIn("the library", skill_text)
+        self.assertNotIn("or a URL means the page shows captures", gates_text)
+        macro_dir = os.path.join(hallmark_dir, "references/macrostructures")
+        for f in sorted(os.listdir(macro_dir)):
+            if f.endswith(".md"):
+                with open(os.path.join(macro_dir, f), encoding="utf-8") as fh:
+                    self.assertNotIn("the library", fh.read(), "hallmark/references/macrostructures/%s still references dropped photo library" % f)
+
     def test_only_expected_skill_md_files_in_repo(self):
         found = []
         for dirpath, dirs, files in os.walk(ROOT):
