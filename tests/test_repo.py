@@ -5,7 +5,7 @@ import unittest
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SKILLS = os.path.join(ROOT, "skills")
-EXPECTED_SKILLS = ["daily-log", "daily-log-setup", "domain-vocabulary", "wiki-synthesis"]
+EXPECTED_SKILLS = ["daily-log", "daily-log-setup", "domain-vocabulary", "visual-motion-vocabulary", "wiki-synthesis"]
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 
