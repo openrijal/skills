@@ -76,9 +76,7 @@ Contemporary, lightly literary, exact. Name the issue, the page count, the date;
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Bricolage Grotesque (opsz,wdth,wght@12..96,75..100,500..800); Source Serif 4 (ital,opsz,wght@0,8..60,400;1,8..60,400).
 
 ```css
 body { color: var(--color-ink-2); font-optical-sizing: auto; font-variant-numeric: oldstyle-nums; }

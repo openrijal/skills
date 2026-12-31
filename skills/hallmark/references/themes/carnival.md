@@ -89,9 +89,7 @@ Loud, short, funny by being exact: the count, the price, the date, one joke a sc
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Golos+Text:wght@400;500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Big Shoulders Display (wght@800); Golos Text (wght@400;500).
 
 ```css
 h1, h2 { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; letter-spacing: var(--tracking-display); line-height: 1; }

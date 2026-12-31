@@ -86,9 +86,7 @@ A catalogue's plainness: the family, the finish, the code, the size at one to on
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700&family=Onest:wght@400;500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Syne (wght@700); Onest (wght@400;500); JetBrains Mono (wght@500).
 
 ```css
 h1, h2, h3 { font-weight: 700; line-height: 1; }

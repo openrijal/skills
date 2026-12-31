@@ -81,9 +81,7 @@ Exact and plain, sentence case: name the record, the field, the year and the pre
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Radio Canada Big (wght@400;700); Radio Canada (wght@400;500).
 
 ```css
 h1, h2, h3 { font-weight: var(--display-weight); line-height: 1; text-align: start; }

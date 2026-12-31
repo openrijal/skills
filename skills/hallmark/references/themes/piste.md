@@ -79,9 +79,7 @@ The morning report: the hour, the group, the week booked, called across the snow
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Barlow Condensed (wght@800); Barlow (wght@400;500).
 
 ```css
 h1, h2, h3 { font-weight: 800; text-transform: uppercase; line-height: 1; }

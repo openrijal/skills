@@ -87,9 +87,7 @@ Cheerful and exact: the price, the quantity, the size, the ship day. It sounds l
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Sofia+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Bowlby One SC; Sofia Sans (wght@400;600;700).
 
 ```css
 h1, h2, h3 { font-family: var(--font-display); font-weight: 400; letter-spacing: var(--tracking-display); line-height: 1.02; }

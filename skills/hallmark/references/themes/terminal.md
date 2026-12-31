@@ -7,7 +7,7 @@ display: mono Martian Mono
 accent: chromatic-green 142
 posture: committed
 keywords: cli, terminal, shell, command-line, tui, self-hosted, open-source, binary, ssh, sysadmin, devops, homelab, install script, package manager, repl, dotfiles, developer tool, phosphor
-material: a near-black ground with a green cast in three lightness steps, pale phosphor ink and one bright phosphor signal with a dim wash of itself, every glyph Martian Mono with heads wide and text narrow, and pictures printed in the page's own glyphs: a photograph rendered as a grid of characters taken from the product's own text, dim cells small, bright cells full, stirred by the cursor
+material: "a near-black ground with a green cast in three lightness steps, pale phosphor ink and one bright phosphor signal with a dim wash of itself, every glyph Martian Mono with heads wide and text narrow, and pictures printed in the page's own glyphs: a photograph rendered as a grid of characters taken from the product's own text, dim cells small, bright cells full, stirred by the cursor"
 photo: duotone paper accent con=20
 pictured: Session, Split hero
 ---
@@ -78,9 +78,7 @@ Commands, flags, paths and exit codes. Declarative and short: name the command, 
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Martian Mono (wdth,wght@75..112.5,400..700).
 
 ```css
 body { font-stretch: var(--stretch-body); font-variant-numeric: tabular-nums; }

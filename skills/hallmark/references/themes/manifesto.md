@@ -78,9 +78,7 @@ Imperative, short, declarative: fighting words, verbs over adjectives, the deman
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Anton; Public Sans (wght@400;500;600).
 
 ```css
 body { color: var(--color-ink-2); }

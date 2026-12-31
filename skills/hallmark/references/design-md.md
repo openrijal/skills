@@ -1,6 +1,6 @@
 # design.md: the locked system
 
-Loaded when the user asks to lock the current build's system into a portable file, or when a redesign reaches more than one page (`redesign.md`), after the scaffold has run: the file is written from `tokens.css`, never from the theme file. A single build never writes `design.md` on its own; `tokens.css` already makes every build portable, and the Picks block offers the lock in one line.
+Loaded when the user asks to lock the current build's system into a portable file, or when a redesign reaches more than one page (`redesign.md`), once `tokens.css` is written: the file is written from `tokens.css`, never from the theme file. A single build never writes `design.md` on its own; `tokens.css` already makes every build portable, and the Picks block offers the lock in one line.
 
 ## Triggers
 
@@ -35,7 +35,7 @@ The locked system. Every Hallmark run reads this first and pages share it. Chang
   --radius-card: <px>;  --radius-pill: <px>;  --rule-hair: <px>;  --shadow-card: <value or none>;
 }
 ```
-The spacing scale, the type scale, the easings and the durations are the scaffold's and live in `tokens.css`.
+The spacing scale, the type scale, the easings and the durations live in `tokens.css`.
 
 ## Controls
 - Primary: <fill> · <radius> · <height>

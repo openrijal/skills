@@ -84,9 +84,7 @@ Measured and exact: what was scanned, how big, how accurate, how soon.
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Geologica:wght,CRSV,SHRP@200..500,0,0..100&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Geologica (wght,CRSV,SHRP@200..500,0,0..100).
 
 ```css
 h1, h2, h3 { font-family: var(--font-display); font-weight: var(--display-weight); font-variation-settings: "SHRP" 100; letter-spacing: var(--tracking-display); line-height: 1; }

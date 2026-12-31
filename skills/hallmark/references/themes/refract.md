@@ -87,9 +87,7 @@ Bright and plain, a little sensory: the temperature, the hour, what the light do
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300;400;500&family=Funnel+Sans:wght@400;500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Funnel Display (wght@300;400;500); Funnel Sans (wght@400;500).
 
 ```css
 h1, h2, h3 { font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); line-height: 1.02; }

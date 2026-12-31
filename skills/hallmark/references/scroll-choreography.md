@@ -1,6 +1,6 @@
 # Scroll choreography: the one earned pattern
 
-The default is still none: the reveal-once in `craft.md` § 5 is the page norm. This file is the exception: a scroll-linked pattern used once, on structure, when the content has a sequence worth pinning or scrubbing. sloplint's F8 counts pattern families and flags a second one.
+The default is still none: the reveal-once in `craft.md` § 5 is the page norm. This file is the exception: a scroll-linked pattern used once, on structure, when the content has a sequence worth pinning or scrubbing. Check gate F8 in [`gates.md`](gates.md) § 5 manually to ensure at most one scroll-choreography pattern family is used per page.
 
 ## Budget
 

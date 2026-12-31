@@ -82,9 +82,7 @@ The bill on the wall: who plays, which night, doors, the price, and whether it h
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@100..150,900&family=Archivo:wght@400;600&family=Archivo+Narrow:wght@600&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Anybody (wdth,wght@100..150,900); Archivo (wght@400;600); Archivo Narrow (wght@600).
 
 ```css
 h1, h2, h3 { font-weight: 900; font-stretch: var(--display-stretch); text-transform: uppercase; line-height: 1.02; }

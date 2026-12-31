@@ -1,6 +1,6 @@
 ---
 name: ui-ux-pro-max
-description: "Prioritized UI/UX design checklist and reference rules for web, mobile, and desktop interfaces. Use when designing, building, reviewing, or fixing interfaces across accessibility, touch and interaction, performance, style consistency, responsive layout, typography, color, animation, forms, navigation, and charts. Includes 141 static UX guidelines in references/quick-reference.md and an app polish and pre-delivery checklist in references/pro-rules.md."
+description: "Prioritized UI/UX design checklist and reference rules for web, mobile, and desktop interfaces. Use when designing, building, reviewing, or fixing interfaces across accessibility, touch and interaction, performance, style consistency, responsive layout, typography, color, animation, forms, navigation, and charts. Includes 240 static UX and app-interface guidelines in references/quick-reference.md and an app polish and pre-delivery checklist in references/pro-rules.md."
 license: MIT
 ---
 
@@ -35,7 +35,7 @@ Skip it for pure backend logic, API/database design, non-visual performance work
 | 9 | Navigation Patterns | HIGH | `quick-reference.md` §9 | Predictable back, Bottom nav <=5, Deep linking | Overloaded nav, Broken back behavior, No deep links |
 | 10 | Charts & Data | LOW | `quick-reference.md` §10 | Legends, Tooltips, Accessible colors | Relying on color alone to convey meaning |
 
-For the full rule list per category (all 141 UX guidelines with rationale), read [`references/quick-reference.md`](references/quick-reference.md). For native and mobile app polish rules (icons, touch feedback, dark mode contrast, safe areas) and the canonical pre-delivery checklist, read [`references/pro-rules.md`](references/pro-rules.md).
+For the full rule list per category (all 240 UX and app-interface guidelines with rationale), read [`references/quick-reference.md`](references/quick-reference.md). For native and mobile app polish rules (icons, touch feedback, dark mode contrast, safe areas) and the canonical pre-delivery checklist, read [`references/pro-rules.md`](references/pro-rules.md).
 
 ## Workflow
 

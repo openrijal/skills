@@ -80,9 +80,7 @@ Race-briefing plain: the distance, the time, the place, as a marshal calls them.
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@800&family=Albert+Sans:wght@400;500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Saira Condensed (wght@800); Albert Sans (wght@400;500); JetBrains Mono (wght@500).
 
 ```css
 h1, h2, h3 { font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); text-transform: uppercase; line-height: 1.02; }

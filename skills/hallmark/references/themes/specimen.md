@@ -79,9 +79,7 @@ Editorial, hand-set, lightly literary. Verbs over adjectives; name the face, the
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400&family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Bodoni Moda (ital,opsz,wght@0,6..96,400..900;1,6..96,400); Geist (wght@400;500); Geist Mono (wght@400).
 
 ```css
 h1, h2, h3 { font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); line-height: 1.02; }

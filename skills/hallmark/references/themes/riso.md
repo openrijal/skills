@@ -77,9 +77,7 @@ Specific and hand-set: name the ink, the sheet, the drum and the price; verbs ov
 
 ## Build hint
 
-```html
-<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Cabinet Grotesk (800); Literata (opsz,wght@7..72,400;7..72,500).
 
 ```css
 h1, h2, h3 { font-weight: var(--display-weight); } h1 { line-height: 0.92; } h2 { line-height: 0.98; }

@@ -11,12 +11,13 @@ None. (`SKILL.md`, `AUDIT.md`, `FIND.md`, `INTERRUPT.md`, `PERFORMANCE.md`, `PLA
 
 ## Local changes
 
-Replaced 96 em dashes with plain punctuation to comply with `tests/test_repo.py` (`test_no_em_dashes_in_prose`):
+Replaced 96 em dashes with plain punctuation to comply with `tests/test_repo.py` (`test_no_em_dashes_in_prose`), and neutralized one external curve-lookup instruction:
 
 - `AUDIT.md`: 14 em dashes across 11 lines.
 - `FIND.md`: 28 em dashes across 27 lines.
 - `PLAN-TEMPLATE.md`: 8 em dashes across 7 lines.
 - `REMOVE.md`: 20 em dashes across 18 lines.
 - `REVIEW.md`: 26 em dashes across 25 lines.
+- `RULES.md`: neutralized the external curve-lookup instruction (`easing.dev` / `easings.co`, line 38) to reuse codebase easing tokens or table curves instead.
 
-Unchanged from upstream: `SKILL.md`, `INTERRUPT.md`, `PERFORMANCE.md`, `RULES.md`.
+Unchanged from upstream: `SKILL.md`, `INTERRUPT.md`, `PERFORMANCE.md`.

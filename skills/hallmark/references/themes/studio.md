@@ -82,9 +82,7 @@ Spare and exact, a little literary. Verbs over adjectives; name the work, the in
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Geist:wght@400;500&family=Sofia+Sans+Extra+Condensed:wght@500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Hedvig Letters Serif (opsz@12..24); Geist (wght@400;500); Sofia Sans Extra Condensed (wght@500).
 
 ```css
 h1, h2, h3 { font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); color: var(--color-ink); font-optical-sizing: auto; line-height: 1.0; }

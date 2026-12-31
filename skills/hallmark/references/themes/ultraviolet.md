@@ -87,9 +87,7 @@ Lowercase, short, exact: the stem, the bar, the minute, the track count. It talk
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500&family=Onest:wght@400&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Outfit (wght@300;500); Onest (wght@400).
 
 ```css
 h1, h2, h3 { font-weight: 500; line-height: 1; text-transform: lowercase; letter-spacing: var(--tracking-display); }

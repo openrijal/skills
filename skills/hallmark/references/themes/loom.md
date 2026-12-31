@@ -87,9 +87,7 @@ The weaver speaking plainly at the loom: the fibre, the metre, the weeks, the ro
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Hanken+Grotesk:wght@400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Libre Caslon Display; Hanken Grotesk (wght@400;500); DM Mono (wght@400;500).
 
 ```css
 h1, h2, h3 { font-weight: 400; line-height: 1.04; font-synthesis: none; }

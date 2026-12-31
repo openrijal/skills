@@ -1,6 +1,13 @@
 ---
 name: animate-expo
-description: Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right: should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `emil-design-eng`.
+description: >-
+  Build animations in React Native and Expo, making the decisions in the order
+  that determines whether they feel right: should it animate, which thread it
+  runs on, which properties, spring or timing, how the gesture hands off, how
+  it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo
+  Router and expo-haptics. Use when animating anything in an Expo app, adding
+  gestures, sheets, screen transitions, press feedback or haptics, or fixing
+  motion that stutters on device. For web animation use `emil-design-eng`.
 ---
 
 # Building Animations in Expo
@@ -81,7 +88,7 @@ Walk down; stop at the first that fits.
 
 Reach for a shared value only when the value is continuous or interruptible. A press scale is a CSS transition; a drag is a shared value. Using a worklet for a two-state toggle is the mobile equivalent of installing a motion library for a fade.
 
-**Dependencies.** Install with `npx expo install <package>`; it resolves the version that matches the project's SDK, which plain `npm install` won't:
+**Dependencies.** Check `package.json` locally to confirm which packages are already installed and match the project's Expo SDK version before using them (never install new packages without explicit user approval):
 
 | Need | Package |
 | --- | --- |
@@ -107,7 +114,7 @@ Reach for a shared value only when the value is continuous or interruptible. A p
 
 **If a finger is dragging, flinging, or releasing it, use a spring.** Press feedback is a discrete state change and uses timing. Springs carry velocity through an interruption; timing curves restart. Everything else uses timing.
 
-Reanimated's spring takes Apple's two designer parameters directly: use this form, not mass/stiffness/damping:
+Reanimated's spring takes Apple's two designer parameters directly. Use this form rather than mass/stiffness/damping:
 
 | Interaction | Config |
 | --- | --- |
@@ -127,7 +134,7 @@ Reanimated's spring takes Apple's two designer parameters directly: use this for
 | Constant motion (progress, marquee) | `linear` |
 | Default | `ease-out` |
 
-**Never `ease-in` on UI.** It starts slow, delaying the exact moment the user is watching. Reanimated's built-ins are as weak as CSS's: use these:
+**Never `ease-in` on UI.** It starts slow, delaying the exact moment the user is watching. Reanimated's built-ins are as weak as CSS's, so use these instead:
 
 ```js
 import { Easing } from 'react-native-reanimated';
@@ -207,7 +214,7 @@ Reduced motion means **fewer and gentler**, not zero: keep opacity and color cha
 
 Check these first when "the animation just doesn't run":
 
-- Install through Expo so versions match the SDK: `npx expo install react-native-reanimated react-native-worklets`. In an Expo project, `babel-preset-expo` configures the worklets Babel plugin automatically, with no `babel.config.js` step. Only a bare RN project without that preset adds the plugin manually, and there it must be last in the list. A missing or misplaced plugin doesn't silently fall back anymore; it throws `Failed to create a worklet` at runtime.
+- Verify in `package.json` that SDK-compatible versions of `react-native-reanimated` and `react-native-worklets` are installed (if either is missing, ask the user before adding dependencies). In an Expo project, `babel-preset-expo` configures the worklets Babel plugin automatically, with no `babel.config.js` step. Only a bare RN project without that preset adds the plugin manually, and there it must be last in the list. A missing or misplaced plugin doesn't silently fall back anymore; it throws `Failed to create a worklet` at runtime.
 - `GestureHandlerRootView` must wrap the app, or gestures do nothing with no error.
 - Reanimated 4 requires the New Architecture.
 - **Expo Go is not a performance environment.** Judge feel in a release build; a dev build's JS thread is slow enough to hide exactly the problems you're looking for.

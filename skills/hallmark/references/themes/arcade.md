@@ -80,9 +80,7 @@ Coin-op plain, said over the noise: the night, the hour, the door price, the mac
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Chivo:wght@400;700;900&family=Silkscreen:wght@700&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Bungee; Chivo (wght@400;700;900); Silkscreen (wght@700).
 
 ```css
 h1, .display { font-family: var(--font-display); font-weight: 400; line-height: 1.02; text-transform: uppercase; text-shadow: -1.5px 0 0 var(--color-crt-r), 1.5px 0 0 var(--color-crt-c); }

@@ -16,9 +16,9 @@ Every model reaches for these first, so they read as unchosen: Inter, Roboto, Op
 
 ## Sources
 
-- **Google Fonts.** Free, served from a CDN, works everywhere. The default source.
-- **Fontshare** (Indian Type Foundry). Free for commercial use, foundry grade. One line: `<link href="https://api.fontshare.com/v2/css?f[]=<family>@<weights>&display=swap" rel="stylesheet">`.
-- **A foundry** (Klim, Pangram Pangram, Production Type, Lineto, Colophon) only when the user has confirmed the licence; then ask which and pick from it directly.
+- **Local or self-hosted fonts (default).** Prefer fonts already bundled in the project, local `@font-face` files supplied by the user, or system-font stacks with metric-matched fallbacks. Do not load external font CDNs by default.
+- **External font hosts (Google Fonts, Fontshare).** Use only when the project already loads fonts from that host or the user explicitly asks to add them; verify licensing and load only the weights used.
+- **A commercial foundry** (Klim, Pangram Pangram, Production Type, Lineto, Colophon) only when the user has confirmed the licence and supplied the local font files; then pick from them directly.
 
 ## Display faces the catalog does not use
 
@@ -52,7 +52,7 @@ Collapse to one family only when the body voice is the brand (a letter, a manife
 
 ## Loading
 
-- Load only the weights the page uses, as one `<link>` per source, with `display=swap`; `<link rel="preconnect">` to the host first.
+- Load only the weights the page actually uses, preferring self-hosted `@font-face` declarations or existing project font loaders with `font-display: swap`.
 - `@font-face` for a self-hosted face carries `font-display: swap` and a metric-matched fallback (`size-adjust`, `ascent-override`, `descent-override`, `line-gap-override`) so the swap does not reflow the fold.
 - Never synthesise bold or italic: `font-synthesis: none`, and load the italic if a head uses it.
 - A variable font loads once and gives every weight; prefer it where the family ships one.

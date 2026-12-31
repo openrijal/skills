@@ -85,9 +85,7 @@ Specification voice: the building type, the stage, the year, the format, a unit 
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Chakra Petch (wght@600); IBM Plex Sans (wght@400;500); IBM Plex Mono (wght@500).
 
 ```css
 h1, h2, h3 { font-weight: 600; }

@@ -90,9 +90,7 @@ Calm and physical, in a potter's words: the cone, the degrees, the hour, the loa
 
 ## Build hint
 
-```html
-<link href="https://api.fontshare.com/v2/css?f[]=boska@500&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Boska (500); Geist (wght@400;500).
 
 ```css
 h1, h2, h3 { font-weight: var(--display-weight); line-height: 1.04; }

@@ -90,9 +90,7 @@ Calm and specific: the hour, the sound, how loud. Never a promise of perfect sle
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Figtree:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Instrument Sans (wght@400;500); Figtree (wght@400;500); JetBrains Mono (wght@400;500).
 
 ```css
 h1, h2, h3 { font-weight: 400; font-synthesis: none; line-height: 1.04; }

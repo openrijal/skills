@@ -82,9 +82,7 @@ Engineered, plain, specific: the model, the state, the unit, the price. Lowercas
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Instrument Serif; Geist (wght@400;500); Geist Mono (wght@400).
 
 ```css
 body { font-variant-numeric: tabular-nums; }

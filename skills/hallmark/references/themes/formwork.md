@@ -89,9 +89,7 @@ A foreman's plain talk: what was poured, where, for whom and when it opens. Shor
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Oswald (wght@700); Archivo (wght@400;500); Archivo Narrow (wght@500).
 
 ```css
 h1, h2, h3 { font-weight: 700; text-transform: uppercase; }

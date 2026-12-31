@@ -29,7 +29,7 @@ photo: muted
 - `posture`: `restrained`, `committed`, `full-palette` or `drenched`.
 - `keywords`: the words in a prompt that route here, lowercase, comma-separated, ten to twenty-five.
 - `material`: one line, the deal prints it: paper, ink, faces, surface, signal. Materials only, no objects.
-- `photo`: the treatment every photograph on a page takes, written into `base.css` by the scaffold as CSS on every image in a slot: `natural`, `warm`, `muted`, `mono`, `duotone <dark> <light>` or `tint <colour>` (token names without `--color-`, so `duotone ink paper`), optionally followed by `con=`, `sat=`, `vib=`, `exp=`, `sepia=`, `high=` or `shad=` with a whole number. Pick what the material would do to a photograph: a newsprint prints it black, a riso pulls it in two inks, a warm studio keeps it natural.
+- `photo`: the treatment every photograph on a page takes, applied in `base.css` as CSS on every image in a slot: `natural`, `warm`, `muted`, `mono`, `duotone <dark> <light>` or `tint <colour>` (token names without `--color-`, so `duotone ink paper`), optionally followed by `con=`, `sat=`, `vib=`, `exp=`, `sepia=`, `high=` or `shad=` with a whole number. Pick what the material would do to a photograph: a newsprint prints it black, a riso pulls it in two inks, a warm studio keeps it natural.
 - `pictured`: upstream metadata recording the shape and hero posture of the upstream preview picture. (Preview `.jpg` images are omitted in this vendored copy.)
 
 ## The body, in order, 3,000 to 8,000 bytes
@@ -43,7 +43,7 @@ photo: muted
 7. **Motion:** one to three lines: how fast, how it eases, what may move.
 8. **Voice:** one or two lines on the copy's register.
 9. **Do-nots:** three to five bullets specific to this theme's own failure modes, never restatements of a gate.
-10. **Build hint:** at most 20 lines of CSS carrying the rules that make the material recognisable (the head setting, the control pair, a well or band surface, a texture if any), every colour, duration, easing and space a token (validate refuses raw milliseconds, a bare `ease`, named colours and raw spacing). Font links as one line.
+10. **Build hint:** at most 20 lines of CSS carrying the rules that make the material recognisable (the head setting, the control pair, a well or band surface, a texture if any), every colour, duration, easing and space a token (no raw milliseconds, bare `ease`, named colours, or raw spacing). List required font families and weights for local loading rather than external CDN `<link>` tags.
 
 ## What a theme may not carry
 

@@ -78,9 +78,7 @@ Warm, honest, seasonal, unhurried. Say the field, the variety, the month, the ac
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Vollkorn:wght@600&family=Hanken+Grotesk:wght@400;500&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Vollkorn (wght@600); Hanken Grotesk (wght@400;500); Newsreader (opsz,wght@6..72,400).
 
 ```css
 body { font-variant-numeric: oldstyle-nums; color: var(--color-ink-2); }

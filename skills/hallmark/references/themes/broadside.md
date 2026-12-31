@@ -89,9 +89,7 @@ A sale bill read aloud: the date, the place, the lot and the hour, each said onc
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Bevan&family=Archivo+Narrow:wght@400;500;600&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Six Caps; Bevan; Archivo Narrow (wght@400;500;600).
 
 ```css
 h1, .display { font-family: var(--font-display); font-weight: 400; text-transform: uppercase; line-height: 0.88; letter-spacing: var(--tracking-display); }

@@ -81,9 +81,7 @@ Plain and unit-bearing: 3.6 ha, 10 ml, 28 days, a pound sign on a price. Never a
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600&family=Red+Hat+Text:wght@400;500&family=Red+Hat+Mono:wght@400;500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Red Hat Display (wght@600); Red Hat Text (wght@400;500); Red Hat Mono (wght@400;500).
 
 ```css
 h1, h2, h3 { font-weight: var(--display-weight); line-height: 1; }

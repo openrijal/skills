@@ -86,9 +86,7 @@ Plain school prose: the shop, the week, the tuition, the deadline, each said onc
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@700&family=Karla:wght@400;600&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Jost (wght@700); Karla (wght@400;600).
 
 ```css
 h1, h2, h3 { font-weight: 700; line-height: 1.02; text-transform: uppercase; }

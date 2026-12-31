@@ -80,9 +80,7 @@ Specific and declarative, with a dry editorial wit: name the place, the day and 
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@700&family=Spectral:ital,wght@0,400;0,500;1,400&family=Libre+Franklin:wght@500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Zilla Slab (wght@700); Spectral (ital,wght@0,400;0,500;1,400); Libre Franklin (wght@500).
 
 ```css
 h1, h2, h3 { font-weight: var(--display-weight); }

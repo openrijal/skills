@@ -1,6 +1,6 @@
 # Quick Reference: Full Rule Set (all 10 categories)
 
-Load this file when doing a UI review/audit pass, or when you need the full checklist for a category beyond the priority table in SKILL.md. This file is the static index of all 141 UX and app-interface guidelines for quick scanning.
+Load this file when doing a UI review/audit pass, or when you need the full checklist for a category beyond the priority table in SKILL.md. This file is the static index of all 240 UX and app-interface guidelines across 10 categories for quick scanning.
 
 ## Contents
 

@@ -87,9 +87,7 @@ The almanac: the hour of light, the pressing day, the orchard by name. Never a t
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@600&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Yeseva One; Archivo (wght@400;500); Archivo Narrow (wght@600).
 
 ```css
 h1, h2, h3 { font-weight: 400; line-height: 1; }

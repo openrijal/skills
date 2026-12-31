@@ -12,6 +12,9 @@ None. (`SKILL.md` and `RECIPES.md` are both vendored.)
 ## Local changes
 
 - `SKILL.md`:
-  - Replaced 47 em dashes across 43 lines with plain punctuation to comply with `tests/test_repo.py` (`test_no_em_dashes_in_prose`).
-  - Added a cross-link from the parallax mention under reduced motion (line 202) to [`../visual-motion-vocabulary/SKILL.md`](../visual-motion-vocabulary/SKILL.md#composition-and-depth).
-- `RECIPES.md`: replaced 25 em dashes across 22 lines with plain punctuation.
+  - Replaced 47 em dashes across 43 lines with plain punctuation to comply with `tests/test_repo.py` (`test_no_em_dashes_in_prose`) and formatted `description:` as a YAML folded scalar (`>-`) so YAML parsers handle colons cleanly.
+  - Replaced `npx expo install` package-installation directives (lines 84 and 210 upstream) with instructions to check `package.json` locally and ask the user before adding dependencies.
+  - Added a cross-link from the parallax mention under reduced motion to [`../visual-motion-vocabulary/SKILL.md`](../visual-motion-vocabulary/SKILL.md#composition-and-depth).
+- `RECIPES.md`:
+  - Replaced 25 em dashes across 22 lines with plain punctuation.
+  - Replaced `npx expo install` setup commands (lines 10, 13, 273 upstream) with a package checklist verified locally in `package.json`.

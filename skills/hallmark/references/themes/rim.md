@@ -77,9 +77,7 @@ Measured and exact: the site, the pass, the time in UTC, the area in square kilo
 
 ## Build hint
 
-```html
-<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Switzer (400,500); Geist Mono (wght@400).
 
 ```css
 h1, h2, h3 { font-weight: var(--display-weight); line-height: 1.02; }

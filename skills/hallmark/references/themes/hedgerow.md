@@ -82,9 +82,7 @@ A field guide's: the plant and where it grows, then how far and when, only where
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Prata; Manrope (wght@400;500;700).
 
 ```css
 h1, h2, h3 { font-weight: 400; line-height: 1.08; font-synthesis: none; }

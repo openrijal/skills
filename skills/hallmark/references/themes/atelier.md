@@ -81,9 +81,7 @@ Hand-set, object-precise: the object, the material, the number made, the days th
 
 ## Build hint
 
-```html
-<link href="https://api.fontshare.com/v2/css?f[]=sentient@300,400&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Sentient (300,400); Hanken Grotesk (wght@400).
 
 ```css
 body { color: var(--color-ink-2); line-height: 1.6; }

@@ -86,9 +86,7 @@ The label: the fruit, the calories, the size of the can, the price of the box. B
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Ultra&family=Chivo:wght@400;500;700&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Ultra; Chivo (wght@400;500;700).
 
 ```css
 h1, h2, h3 { font-weight: var(--display-weight); line-height: 1.08; }

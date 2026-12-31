@@ -85,9 +85,7 @@ Plain, warm second-person sentences about the work and the money: who, how much,
 
 ## Build hint
 
-```html
-<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): General Sans (400,500,600); Geist Mono (wght@400).
 
 ```css
 h1, h2, h3 { font-weight: var(--display-weight); }

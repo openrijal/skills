@@ -41,9 +41,9 @@ The `[data-mode]` attribute wins over the media query by construction (the media
 - **Shadows off.** Elevation is lightness (the +3% ladder) or an inset hairline ring (`box-shadow: inset 0 0 0 1px var(--color-rule)`). A drop shadow on dark reads as glow; glow is legal only under the atmospheric genre carve-out (`genres/atmospheric.md` § Allowed here: two fixed blooms), which is a theme behaviour, not a mode behaviour.
 - **Cards lighter than canvas.** `paper-2` on `paper`, always; a card darker than its ground reads as a hole.
 - **One heading colour.** Headings all run `--color-ink`; per-heading colour variety that worked on light fragments on dark.
-- **Images.** Never CSS `invert`/`brightness` on raster images. Pick photographs that hold up on a dark ground (the library's `dark` and `mid` tones), or set a light one in a `paper-2` well so it reads as a plate. A theme's multiply plates (a duotone treatment, texture) need their dark-mode pair; texture.md notes the overlay swap for grain.
+- **Images.** Never CSS `invert`/`brightness` on raster images. Pick user-supplied photographs with dark or mid tones that hold up on a dark ground, or set a light one in a `paper-2` well so it reads as a plate. A theme's multiply plates (a duotone treatment, texture) need their dark-mode pair; texture.md notes the overlay swap for grain.
 - **Charts.** Marks re-derive like accents (chroma down, L up); gridlines from the dark `--color-rule`; see data-viz.md § Dark.
 
 ## Verification
 
-Both modes run the full gate sweep: contrast gates 40-41 on every pairing in both modes (the render tier only sees the default mode; check the dark pairings numerically), gate 7a and 7b (no pure black or white) bind on the dark block too, and the stamp records `modes: light+dark` so the log knows.
+Both modes run the full manual gate sweep in `gates.md`: check contrast gates 40-41 numerically and visually on every pairing in both modes, confirm gates 7a and 7b (no pure black or white) bind on the dark block too, and record `modes: light+dark` in the CSS stamp.

@@ -90,9 +90,7 @@ Calm and exact: what ran, when, what is left.
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500;600&family=Wix+Madefor+Text:wght@400;500;600&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Wix Madefor Display (wght@400;500;600); Wix Madefor Text (wght@400;500;600).
 
 ```css
 h1, h2, h3 { font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); }

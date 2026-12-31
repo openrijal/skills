@@ -35,7 +35,7 @@ Decision order for easing:
 --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);     /* iOS-like drawer curve (Ionic) */
 ```
 
-Find other curves at [easing.dev](https://easing.dev/) or [easings.co](https://easings.co/). Don't hand-roll one.
+For other curves, reuse the codebase's existing easing tokens or the closest standard curve in this table. Don't hand-roll arbitrary curves or fetch them from external sites.
 
 **UI animations stay under 300ms. Modals, drawers, sheets, and toasts are the documented exceptions:**
 

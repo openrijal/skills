@@ -76,9 +76,7 @@ Cool and spare, the night shift's register: the hour, the count, the cost. Short
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@100,400;100,500;125,300&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Mona Sans (wdth,wght@100,400;100,500;125,300).
 
 ```css
 h1, h2 { font-weight: var(--display-weight); font-stretch: var(--display-stretch); line-height: 1.04; }

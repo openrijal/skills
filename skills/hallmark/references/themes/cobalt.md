@@ -85,9 +85,7 @@ Declarative and specific, like a good changelog: the event, the endpoint, the st
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Familjen Grotesk (wght@500;600); IBM Plex Sans (wght@400;500); JetBrains Mono (wght@400;500).
 
 ```css
 h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing: var(--tracking-display); color: var(--color-ink); } h3 { font-weight: 500; }

@@ -78,9 +78,7 @@ Flyer voice: the date, the door, the price, the table number.
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): League Gothic; Newsreader (ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400).
 
 ```css
 h1, h2 { font-weight: 400; text-transform: uppercase; line-height: 1; } h1 { line-height: 0.92; }

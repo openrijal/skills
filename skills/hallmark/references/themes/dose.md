@@ -83,9 +83,7 @@ A pharmacist's plainness, spoken by a family: the name, the dose, the time, who 
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@700&family=Instrument+Sans:wght@400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Schibsted Grotesk (wght@700); Instrument Sans (wght@400;500); DM Mono (wght@400;500).
 
 ```css
 h1, h2, h3 { font-family: var(--font-display); font-weight: 700; letter-spacing: var(--tracking-display); line-height: 1.02; }

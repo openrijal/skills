@@ -79,9 +79,7 @@ The stall-holder's, out loud on a Thursday morning: the fruit, the day it comes,
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@800&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Gabarito (wght@800); Manrope (wght@500;700).
 
 ```css
 h1, h2, h3 { font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); }

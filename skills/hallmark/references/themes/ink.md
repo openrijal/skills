@@ -86,9 +86,7 @@ The desk volunteer's: what is in, when it is back, who is on Saturday. Short, ki
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Epilogue (wght@400;600;700); IBM Plex Mono (wght@400).
 
 ```css
 h1, h2, h3 { font-weight: var(--display-weight); line-height: 1.02; }

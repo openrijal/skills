@@ -88,7 +88,7 @@ The two belong together: the flash is the only feedback the browser gives, so on
 
 ### 3. Layout has the wrong height
 
-`100vh` on mobile is the *largest* viewport; the height with the browser chrome collapsed. On page load the URL bar is visible, so a `100vh` element overflows by the height of that bar, and a bottom-pinned button sits under it. Use the dynamic and small units instead:
+`100vh` on mobile is the *largest* viewport, meaning the height with the browser chrome collapsed. On page load the URL bar is visible, so a `100vh` element overflows by the height of that bar, and a bottom-pinned button sits under it. Use the dynamic and small units instead:
 
 ```css
 /* App shell, drawers, anything that should track the visible area as chrome shows/hides */

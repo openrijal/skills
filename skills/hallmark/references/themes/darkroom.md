@@ -83,9 +83,7 @@ Lab notes and a collector's sheet: series, plate, place, month, edition, paper. 
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@200;400&family=Barlow:wght@300;400&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Sofia Sans Extra Condensed (wght@200;400); Barlow (wght@300;400).
 
 ```css
 h1, h2, .figure { font-family: var(--font-display); font-weight: 200; text-transform: uppercase; line-height: 1; letter-spacing: var(--tracking-display); }

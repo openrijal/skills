@@ -4,13 +4,13 @@ The canvas, the sizes, the sections and the hero for every theme build; a custom
 
 ## 1. The canvas
 
-- **One container, centred and capped:** `.container` from the scaffold, `--container` 1440px with `--gutter` 64px, so content is 1312px wide at 1440 and stays 1312px at 1920 while the gutters grow (44d).
+- **One container, centred and capped:** `.container` in `base.css`, `--container` 1440px with `--gutter` 64px, so content is 1312px wide at 1440 and stays 1312px at 1920 while the gutters grow (44d).
 - **Twelve columns inside it**, `--gap-columns` 32px apart: one column is 80px, four 416px, six 640px, eight 864px. Every section places its parts on these columns, so left edges line up from the nav to the footer.
 - **Every section:** the outer element owns the background and the block padding, the inner `.container` the width and only `padding-inline` (a `padding` shorthand there silently zeroes the rhythm). A full-bleed band changes the background and keeps the container.
 
 ## 2. Sizes
 
-The scaffold writes these tokens and `base.css` sets them on the elements. A theme changes faces, weights, tracking and case; the steps hold, except where a theme sets its display a step larger.
+Define these tokens in `tokens.css` and apply them to elements in `base.css`. A theme changes faces, weights, tracking and case; the steps hold, except where a theme sets its display a step larger.
 
 | Role | Token | At 1440 | Element |
 | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ The scaffold writes these tokens and `base.css` sets them on the elements. A the
 
 ## 3. Rhythm between sections
 
-- Sections part by the three scaffold steps, `--section-gap-s` 120px, `--section-gap` 144px and `--section-gap-l` 176px, mixed (59). A band (a change of paper) takes `--section-gap-s` of padding top and bottom.
+- Sections part by the three section-gap tokens, `--section-gap-s` 120px, `--section-gap` 144px and `--section-gap-l` 176px, mixed (59). A band (a change of paper) takes `--section-gap-s` of padding top and bottom.
 - Space is earned by mass: a 144px gap frames a 700px section and is a hole under a 200px one. An empty-looking page wants a bigger head, a bigger visual or a fuller section, not a smaller gap.
 - Six to nine sections, hero and footer included; five on a thin prompt, never fewer. Height follows content (often 5,000 to 8,000px with pictures and a full prompt, 3,000 to 4,000px on a thin one); never pad toward a height.
 
@@ -101,4 +101,4 @@ The first screen at 1440 x 900 and 1920 x 1080, and only the first screen (44c).
 
 ## 8. Before shipping
 
-Scroll the page at 1440 x 900 one screen at a time: is something on each screen big enough to be its reason? A screen holding only a heading and a line wants a bigger visual, the line set as a statement, or two sections merged. Then squint: with the words blurred, each section still has a shape and the page a rhythm of heavy and light. The render tier measures width (77), head scale (78), the hero's foot (79) and the photo share (83); the eye judges the rest.
+Scroll the page at 1440 x 900 one screen at a time: is something on each screen big enough to be its reason? A screen holding only a heading and a line wants a bigger visual, the line set as a statement, or two sections merged. Then squint: with the words blurred, each section still has a shape and the page a rhythm of heavy and light. Check width (77), head scale (78), the hero's foot (79) and the photo share (83) against your screenshots and CSS, and judge the rest by eye.

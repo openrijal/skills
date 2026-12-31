@@ -85,9 +85,7 @@ Ledger-plain and dated: the item, the weight, the year, the town, as a clerk wou
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600&family=Grenze:wght@400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Grenze Gotisch (wght@600); Grenze (wght@400); Hanken Grotesk (wght@400;500;600).
 
 ```css
 h1, h2 { font-weight: 600; line-height: 0.92; }

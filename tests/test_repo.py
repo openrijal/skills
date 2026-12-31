@@ -43,6 +43,34 @@ def frontmatter(path):
     return text[4:end], text[end + 5:]
 
 
+def check_yaml_scalars(fm, path):
+    try:
+        import yaml
+    except ImportError:
+        yaml = None
+    if yaml is not None:
+        parsed = yaml.safe_load(fm)
+        assert isinstance(parsed, dict), "%s: frontmatter must parse as a YAML mapping" % path
+        return
+    in_block = False
+    for idx, line in enumerate(fm.splitlines(), 1):
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        if in_block:
+            if line.startswith((" ", "\t")):
+                continue
+            in_block = False
+        m = re.match(r"^[A-Za-z0-9_.-]+:\s*(.*)$", line)
+        if not m:
+            continue
+        val = m.group(1).strip()
+        if not val or val in (">", ">-", "|", "|-"):
+            in_block = True
+            continue
+        if not ((val.startswith('"') and val.endswith('"')) or (val.startswith("'") and val.endswith("'"))):
+            assert ": " not in val, "%s:%d: unquoted YAML scalar contains ': ' (%s)" % (path, idx, val[:60])
+
+
 class SkillSpecTests(unittest.TestCase):
     def skill_dirs(self):
         return sorted(d for d in os.listdir(SKILLS) if os.path.isdir(os.path.join(SKILLS, d)))
@@ -52,7 +80,9 @@ class SkillSpecTests(unittest.TestCase):
 
     def test_frontmatter_follows_spec(self):
         for d in self.skill_dirs():
-            fm, body = frontmatter(os.path.join(SKILLS, d, "SKILL.md"))
+            skill_path = os.path.join(SKILLS, d, "SKILL.md")
+            fm, body = frontmatter(skill_path)
+            check_yaml_scalars(fm, skill_path)
             name = re.search(r"^name:\s*(\S+)\s*$", fm, re.M).group(1)
             self.assertEqual(name, d, "name must match the folder")
             self.assertLessEqual(len(name), 64)
@@ -67,6 +97,10 @@ class SkillSpecTests(unittest.TestCase):
             self.assertLess(len(body.splitlines()), 500)
 
     def test_vendored_design_skills_have_provenance_and_markdown_only(self):
+        forbidden = re.compile(
+            r"(npx expo install|easing\.dev|easings\.co|fonts\.googleapis\.com|api\.fontshare\.com)",
+            re.I,
+        )
         for s in VENDORED_DESIGN_SKILLS:
             skill_dir = os.path.join(SKILLS, s)
             self.assertTrue(os.path.isfile(os.path.join(skill_dir, "SOURCE.md")), "%s missing SOURCE.md" % s)
@@ -74,11 +108,22 @@ class SkillSpecTests(unittest.TestCase):
             self.assertTrue(has_license, "%s missing LICENSE or LICENSE.txt" % s)
             for dirpath, _, files in os.walk(skill_dir):
                 for f in files:
-                    rel = os.path.relpath(os.path.join(dirpath, f), skill_dir)
+                    p = os.path.join(dirpath, f)
+                    rel = os.path.relpath(p, skill_dir)
                     self.assertTrue(
                         f.endswith(".md") or f in ("LICENSE", "LICENSE.txt"),
                         "%s contains unexpected non-markdown file: %s" % (s, rel),
                     )
+                    if f.endswith(".md") and f != "SOURCE.md":
+                        with open(p, encoding="utf-8") as fh:
+                            text = fh.read()
+                        self.assertIsNone(
+                            forbidden.search(text),
+                            "%s/%s contains forbidden remote-fetch or package-install instruction" % (s, rel),
+                        )
+                        if s == "hallmark" and os.path.basename(dirpath) == "themes" and f != "README.md":
+                            fm, _ = frontmatter(p)
+                            check_yaml_scalars(fm, p)
 
     def test_only_expected_skill_md_files_in_repo(self):
         found = []

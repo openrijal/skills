@@ -112,7 +112,7 @@ Built-in CSS easings are too weak. Use these:
 
 **If you write `var(--ease-out)`, define it in the same answer**, unless the codebase already has it. An undefined variable makes the whole `transition` invalid, so nothing animates.
 
-Need a curve that isn't here? Take it from [easing.dev](https://easing.dev/) or [easings.co](https://easings.co/). Don't hand-roll one.
+Need a curve that isn't here? Reuse an existing easing token from the codebase or pick the closest standard curve from the table above. Don't hand-roll arbitrary cubic-beziers or fetch curves from external sites.
 
 **Duration:**
 

@@ -81,9 +81,7 @@ Declarative, dated, exact: cite the figure, the edition, the source, the unit. N
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Hanken Grotesk (wght@500;600); Newsreader (ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400); IBM Plex Mono (wght@400;500).
 
 ```css
 body { color: var(--color-ink-2); }

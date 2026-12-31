@@ -84,9 +84,7 @@ Warm, smart, casual, direct, written to the grown-up beside the child. Sentence 
 
 ## Build hint
 
-```html
-<link href="https://api.fontshare.com/v2/css?f[]=chillax@500,600&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Chillax (500,600).
 
 ```css
 h1, h2, h3 { font-weight: var(--display-weight); }

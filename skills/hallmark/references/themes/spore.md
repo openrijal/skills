@@ -86,9 +86,7 @@ A maker's log: the name, the day, the hour, the vintage, the price. No wellness,
 
 ## Build hint
 
-```html
-<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-```
+Fonts (load locally via `@font-face` or the project's font setup): Young Serif; Instrument Sans (ital,wght@0,400;0,500;0,600;1,400).
 
 ```css
 h1, h2, h3 { font-family: var(--font-display); font-weight: 400; letter-spacing: var(--tracking-display); line-height: 1.02; }
